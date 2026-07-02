@@ -1,0 +1,14 @@
+# Python cache and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local ML/runtime artifacts
+.keras/
+.matplotlib/
+appdata/
+*.log
+
+# Editor/user-local settings
+.vscode/
